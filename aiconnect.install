@@ -1,0 +1,16 @@
+<?php
+
+/**
+ * @file
+ * Updates of the AI Connect module.
+ */
+
+/**
+ * Adds the folder of the chat scripts, jsDelivr by default.
+ */
+function aiconnect_update_10001(): void {
+  $config = \Drupal::configFactory()->getEditable('aiconnect.settings');
+  if ($config->get('script_base') === NULL) {
+    $config->set('script_base', 'https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist')->save();
+  }
+}

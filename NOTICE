@@ -1,0 +1,8 @@
+AI Connect for Drupal
+
+The tool descriptions, the search behaviour and the settings texts follow the
+AI Connect WordPress plugin, part of https://github.com/tensorpass/aiconnect,
+Copyright TensorPass, licensed under the Apache License, Version 2.0.
+
+The chat itself is the Web Components script of the npm package
+@tensorpass/aiconnect-elements, which this module loads and does not include.

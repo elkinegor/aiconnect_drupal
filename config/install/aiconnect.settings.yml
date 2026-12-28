@@ -1,0 +1,4 @@
+site_key: ''
+dev_id: ''
+# The folder the chat's scripts load from: jsDelivr, or the site's own copy of dist/ of @tensorpass/aiconnect-elements.
+script_base: 'https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist'

@@ -1,0 +1,33 @@
+aiconnect.settings:
+  type: config_object
+  label: 'AI Connect settings'
+  mapping:
+    site_key:
+      type: string
+      label: 'TensorPass site key'
+    dev_id:
+      type: string
+      label: 'Developer ID'
+    script_base:
+      type: string
+      label: 'Folder of the chat scripts'
+
+block.settings.aiconnect_chat:
+  type: block_settings
+  label: 'AI Connect chat block'
+  mapping:
+    variant:
+      type: string
+      label: 'Variant'
+    heading:
+      type: label
+      label: 'Heading'
+    launcher_label:
+      type: label
+      label: 'Launcher label'
+    placeholder:
+      type: label
+      label: 'Placeholder'
+    system:
+      type: text
+      label: 'Instructions to the model'

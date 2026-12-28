@@ -1,0 +1,26 @@
+aiconnect.settings:
+  path: '/admin/config/services/aiconnect'
+  defaults:
+    _form: '\Drupal\aiconnect\Form\SettingsForm'
+    _title: 'AI Connect'
+  requirements:
+    _permission: 'administer aiconnect'
+
+aiconnect.mcp:
+  path: '/aiconnect/mcp'
+  defaults:
+    _controller: '\Drupal\aiconnect\Controller\McpController::handle'
+  methods: [POST, GET, DELETE]
+  requirements:
+    _access: 'TRUE'
+  options:
+    no_cache: TRUE
+
+aiconnect.sign_in:
+  path: '/aiconnect/sign-in'
+  defaults:
+    _controller: '\Drupal\aiconnect\Controller\SignInController::page'
+  requirements:
+    _access: 'TRUE'
+  options:
+    no_cache: TRUE

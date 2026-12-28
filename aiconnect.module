@@ -1,0 +1,31 @@
+<?php
+
+/**
+ * @file
+ * Points the chat's script at the folder the settings name.
+ */
+
+/**
+ * jsDelivr's copy of dist/ of @tensorpass/aiconnect-elements, release 0.1.
+ */
+const AICONNECT_DEFAULT_SCRIPT_BASE = 'https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist';
+
+/**
+ * Implements hook_library_info_alter().
+ */
+function aiconnect_library_info_alter(array &$libraries, string $extension): void {
+  if ($extension !== 'aiconnect' || !isset($libraries['elements']['js'])) {
+    return;
+  }
+  $base = aiconnect_script_base();
+  $definition = reset($libraries['elements']['js']);
+  $libraries['elements']['js'] = [$base . '/aiconnect-elements.js' => $definition];
+}
+
+/**
+ * The folder the chat's scripts load from, without a trailing slash.
+ */
+function aiconnect_script_base(): string {
+  $base = rtrim((string) \Drupal::config('aiconnect.settings')->get('script_base'), '/');
+  return $base !== '' ? $base : AICONNECT_DEFAULT_SCRIPT_BASE;
+}

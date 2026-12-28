@@ -1,0 +1,8 @@
+name: 'AI Connect'
+type: module
+description: 'Adds the TensorPass AI Connect chat as a block and serves the site''s published content to it as an MCP server.'
+package: AI
+core_version_requirement: ^10.3 || ^11
+dependencies:
+  - drupal:node
+configure: aiconnect.settings

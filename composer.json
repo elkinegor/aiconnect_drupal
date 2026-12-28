@@ -1,0 +1,10 @@
+{
+  "name": "elkinegor/aiconnect_drupal",
+  "description": "The TensorPass AI Connect chat for Drupal: a block, and an MCP server over the site's published content.",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "keywords": ["drupal", "ai", "chat", "mcp", "ai-connect", "tensorpass"],
+  "require": {
+    "drupal/core": "^10.3 || ^11"
+  }
+}

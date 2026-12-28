@@ -1,0 +1,4 @@
+services:
+  aiconnect.content_tools:
+    class: Drupal\aiconnect\Mcp\ContentTools
+    arguments: ['@entity_type.manager', '@entity_field.manager', '@renderer', '@account_switcher', '@date.formatter']

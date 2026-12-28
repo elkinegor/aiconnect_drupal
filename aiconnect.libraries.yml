@@ -1,0 +1,11 @@
+# The Web Components script from jsDelivr, as the AI Connect README gives it. hook_library_info_alter() points it
+# at the folder the settings name, for a site that serves its own copy. It loads aiconnect-mcp.js from the
+# same folder on the first question, and jsDelivr sends the CORS header that needs. The WordPress plugin loads
+# the same file as a plain deferred script.
+elements:
+  js:
+    https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js:
+      type: external
+      minified: true
+      attributes:
+        defer: true

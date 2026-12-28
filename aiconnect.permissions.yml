@@ -1,0 +1,4 @@
+administer aiconnect:
+  title: 'Administer AI Connect'
+  description: 'Set the TensorPass site key and the Developer ID.'
+  restrict access: true

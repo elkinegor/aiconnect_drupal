@@ -1,0 +1,5 @@
+aiconnect.settings:
+  title: 'AI Connect'
+  description: 'The TensorPass site key and the Developer ID written on every chat.'
+  parent: system.admin_config_services
+  route_name: aiconnect.settings
